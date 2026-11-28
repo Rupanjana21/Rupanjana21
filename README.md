@@ -72,6 +72,22 @@ A project focused on applying AI to resume analysis and improving the resume eva
 
 ---
 
+---
+
+## Connect With Me
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/rupanjanabhunia?utm_source=share_via&utm_content=profile&utm_medium=member_android">
+    <img src="https://img.shields.io/badge/LinkedIn-547F96?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://github.com/Rupanjana21">
+    <img src="https://img.shields.io/badge/GitHub-555B61?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="rupanjanaa82@gmail.com">
+    <img src="https://img.shields.io/badge/Email-91A8A7?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
+
 ## GitHub Overview
 
 <div align="center">
